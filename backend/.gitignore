@@ -1,0 +1,4 @@
+node_modules
+.secret
+firebase-key.json
+*-firebase-adminsdk-*.json
